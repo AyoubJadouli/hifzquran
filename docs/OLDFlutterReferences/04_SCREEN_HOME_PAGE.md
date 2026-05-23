@@ -8,7 +8,7 @@
 
 ## 📌 CONTEXT FOR THE AGENT
 
-You are building the **Home Page** of a Quran memorization app called **Hifz Companion**. This page is simultaneously a **Reader** (browse verses), a **Player** (play back recorded recitations with nested repetition loops), and a **Navigator** (move between chunks and surahs). It also provides a **Record** entry point that pushes a full-screen recording page on top.
+You are building the **Home Page** of a Quran memorization app called **MyVoiceHifz**. This page is simultaneously a **Reader** (browse verses), a **Player** (play back recorded recitations with nested repetition loops), and a **Navigator** (move between chunks and surahs). It also provides a **Record** entry point that pushes a full-screen recording page on top.
 
 **Core philosophy**: Low-effort Hifz through passive listening. Users record their recitations chunk-by-chunk, then listen passively throughout daily activities (headphones on, screen off) until they memorize the Quran. Everything happens inline on this page — no separate player screen.
 
@@ -627,7 +627,7 @@ USER TAPS [🎤 Record]
 | Lock screen controls | Play/Pause/Stop + prev/next verse. Metadata: surah name, verse range |
 | Notification | Android: `MediaStyle` notification. iOS: Control Center integration |
 | Bluetooth/headset | Auto-resume on headphone reconnect. Pause on disconnect |
-| MediaSession metadata | Title: `{surahName} · Verse {N}`. Artist: `Hifz Companion`. Album: `{recordingName}` |
+| MediaSession metadata | Title: `{surahName} · Verse {N}`. Artist: `MyVoiceHifz`. Album: `{recordingName}` |
 | Sleep timer | Runs in background. Auto-fades and stops even with screen off |
 | Audio focus | Respect system audio focus. Duck/pause during calls. Resume after |
 

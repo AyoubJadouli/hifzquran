@@ -265,7 +265,7 @@ class HifzAudioHandler extends BaseAudioHandler with SeekHandler {
     mediaItem.add(MediaItem(
       id: 'hifz_current',
       title: '$surahName · Verse $verseNum',
-      artist: 'Hifz Companion',
+      artist: 'MyVoiceHifz',
       album: recordingName,
       duration: _recitationPlayer.duration,
       artUri: Uri.parse('asset:///assets/icon/app_icon.png'),

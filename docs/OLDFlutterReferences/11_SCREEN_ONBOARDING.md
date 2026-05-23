@@ -23,7 +23,7 @@ Welcome new users, explain the app philosophy, collect initial preferences, and 
 │                        ﷽                                     │
 │                                                              │
 │                                                              │
-│                   🕌  Hifz Companion                         │
+│                   🕌  MyVoiceHifz                         │
 │                                                              │
 │                                                              │
 │              Memorize the Quran effortlessly                 │
@@ -47,7 +47,7 @@ Welcome new users, explain the app philosophy, collect initial preferences, and 
 ```
 ┌──────────────────────────────────────────────────────────────┐
 │                                                              │
-│                  How Hifz Companion Works                    │
+│                  How MyVoiceHifz Works                    │
 │                                                              │
 │                                                              │
 │              ╭────────────────────╮                          │
@@ -211,7 +211,7 @@ Welcome new users, explain the app philosophy, collect initial preferences, and 
 │                                                              │
 │                   🕌                                          │
 │                                                              │
-│              Hifz Companion                                  │
+│              MyVoiceHifz                                  │
 │                                                              │
 │                                                              │
 │                                                              │

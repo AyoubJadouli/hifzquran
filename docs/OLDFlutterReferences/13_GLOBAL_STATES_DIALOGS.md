@@ -144,7 +144,7 @@ When audio is playing in the background, show a persistent notification:
 
 ```
 ┌──────────────────────────────────────────────────────┐
-│  🕌 Hifz Companion                         10:34 AM  │
+│  🕌 MyVoiceHifz                         10:34 AM  │
 │  ▶ Al-Fatihah · Verse 4 of 7                         │
 │  Morning Session 1 · 1.0x                             │
 │  [⏸ Pause]  [⏹ Stop]  [⏭ Next Verse]                │

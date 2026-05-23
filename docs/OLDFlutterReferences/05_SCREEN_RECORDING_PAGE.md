@@ -8,7 +8,7 @@
 
 ## 📌 CONTEXT FOR THE AGENT
 
-You are building the **Recording Page** of a Quran memorization app called **Hifz Companion**. This is a **full-screen, immersive activity** that pushes on top of the Home Page. It captures the user's voice reciting Quranic verses **one at a time**, saving each verse as a **separate audio file**. The flow is **forward-only** — no going back to re-record previous verses (only the current verse can be redone).
+You are building the **Recording Page** of a Quran memorization app called **MyVoiceHifz**. This is a **full-screen, immersive activity** that pushes on top of the Home Page. It captures the user's voice reciting Quranic verses **one at a time**, saving each verse as a **separate audio file**. The flow is **forward-only** — no going back to re-record previous verses (only the current verse can be redone).
 
 The user enters this page by tapping 🎤 Record on the Home Page. On completion, it saves a `Recording` entity (containing references to all per-verse audio files) and pops back to the Home Page.
 

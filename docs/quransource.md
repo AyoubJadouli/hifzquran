@@ -176,7 +176,7 @@ If you need **pre-recorded recitations** for sync:
 
 ---
 
-### **6️⃣ Quick Start: Recommended Setup for Hifz Companion**
+### **6️⃣ Quick Start: Recommended Setup for MyVoiceHifz**
 
 **Minimal Bundle** (production-ready):
 ```bash
@@ -297,7 +297,7 @@ if (!quranBox.containsKey('quran_data')) {
 
 ---
 
-## ✅ **Recommendation for Hifz Companion**
+## ✅ **Recommendation for MyVoiceHifz**
 
 **Use Islamic Network API + Tanzil hybrid**:
 1. ✅ Clone Islamic Network (structured JSON, all translations)

@@ -2,7 +2,7 @@
 
 ## 🕌 App Identity
 
-- **Name**: Hifz Companion
+- **Name**: MyVoiceHifz
 - **Tagline**: Memorize the Quran effortlessly through passive listening
 - **Platform**: Flutter (iOS + Android + Web PWA)
 - **Stage**: MVP (v1.0)
